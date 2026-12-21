@@ -148,6 +148,7 @@ github.com/unidoc/unipdf/v5 v5.0.0/go.mod h1:DZSD0olgwYqspNWUOhYM28KqfHFLrorDNmi
 github.com/unidoc/unipdf/v5 v5.1.0/go.mod h1:7z0yLljYAhiIom5XEM2UdI5SBX3IVMpsgFSNySOGQzA=
 github.com/unidoc/unipdf/v5 v5.2.0/go.mod h1:BKkxeF8cl8WwG1ydUdlRWSfxNlYy73t1hb+qV0ysEH0=
 github.com/unidoc/unipdf/v5 v5.3.0/go.mod h1:aG2OE9ZaWoWJl+3UpvUdbCyp6WSC0d3/ZGOjSltsJxY=
+github.com/unidoc/unipdf/v5 v5.3.1/go.mod h1:aG2OE9ZaWoWJl+3UpvUdbCyp6WSC0d3/ZGOjSltsJxY=
 github.com/unidoc/unitype v0.2.1 h1:x0jMn7pB/tNrjEVjy3Ukpxo++HOBQaTCXcTYFA6BH3w=
 github.com/unidoc/unitype v0.2.1/go.mod h1:mafyug7zYmDOusqa7G0dJV45qp4b6TDAN+pHN7ZUIBU=
 github.com/unidoc/unitype v0.4.0 h1:/TMZ3wgwfWWX64mU5x2O9no9UmoBqYCB089LYYqHyQQ=
