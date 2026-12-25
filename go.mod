@@ -4,8 +4,8 @@ go 1.25.0
 
 require (
 	github.com/adrg/sysfont v0.1.2
-	github.com/unidoc/unipdf/v5 v5.3.1
-	github.com/unidoc/unipdf/v5 v5.3.1
+	github.com/unidoc/unipdf/v3 v3.69.0
+	github.com/unidoc/unipdf/v5 v5.4.0
 )
 
 require (
@@ -22,7 +22,7 @@ require (
 	github.com/unidoc/pkcs7 v0.5.0 // indirect
 	github.com/unidoc/timestamp v0.0.0-20200412005513-91597fd3793a // indirect
 	github.com/unidoc/unichart v0.5.2 // indirect
-	github.com/unidoc/unitype v0.5.1 // indirect
+	github.com/unidoc/unitype v0.6.0 // indirect
 	go.yaml.in/yaml/v3 v3.0.5 // indirect
 	golang.org/x/crypto v0.55.0 // indirect
 	golang.org/x/image v0.45.0 // indirect
